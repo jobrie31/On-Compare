@@ -1,0 +1,128 @@
+.q-page {
+  min-height: 100vh;
+  background: #ffffff;
+  color: #0b1220;
+  font: 500 16px/1.55 ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+  padding-bottom: 40px;
+}
+
+/* Header */
+.q-head {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 18px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.q-brand {
+  font-weight: 900;
+  font-size: 22px;
+  background: linear-gradient(90deg, #22d3ee, #7c3aed);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.q-back {
+  color: #22d3ee;
+  font-weight: 700;
+  text-decoration: none;
+}
+.q-back:hover {
+  text-decoration: underline;
+}
+
+/* Hero */
+.q-hero {
+  text-align: center;
+  margin: 30px auto 20px;
+  max-width: 700px;
+}
+.q-hero h1 {
+  font-size: clamp(26px, 5vw, 42px);
+  font-weight: 900;
+}
+.q-sub {
+  color: #475569;
+}
+
+/* Alerts */
+.q-alert {
+  max-width: 700px;
+  margin: 10px auto;
+  padding: 14px 16px;
+  border-radius: 12px;
+  font-weight: 700;
+  text-align: center;
+}
+.q-alert.ok {
+  background: rgba(16, 185, 129, 0.15);
+  color: #10b981;
+}
+.q-alert.error {
+  background: rgba(239, 68, 68, 0.15);
+  color: #ef4444;
+}
+
+/* Card/Form */
+.q-card {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+.q-grid {
+  display: grid;
+  gap: 16px;
+}
+.q-col-span {
+  grid-column: 1 / -1;
+}
+.q-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.q-field label {
+  font-weight: 700;
+}
+.q-field input {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #0b1220;
+}
+.q-field input:focus {
+  border-color: #22d3ee;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.3);
+}
+
+/* Button */
+.q-actions {
+  margin-top: 20px;
+  text-align: center;
+}
+.q-btn {
+  padding: 14px 22px;
+  border-radius: 999px;
+  font-weight: 900;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+.q-btn.primary {
+  background: linear-gradient(135deg, #22d3ee, #7c3aed);
+  color: #fff;
+}
+.q-btn.primary:hover {
+  transform: translateY(-2px);
+}
+.q-btn.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
