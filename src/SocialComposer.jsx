@@ -541,3 +541,7 @@ function drawWrapped(ctx, text, x, y, maxWidth, lineHeight) {
   }
   if (line) ctx.fillText(line, x, yy);
 }
+
+
+
+// Permet de changer manuellement de variante si tu veux un autre style le même jour
